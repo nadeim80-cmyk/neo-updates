@@ -1,2 +1,2 @@
-# engineerex-updates
-ENGINEEREX Tools Hub - release and update feed
+# neo-updates
+NEO Hub - release and update feed
